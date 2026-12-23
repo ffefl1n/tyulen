@@ -19,7 +19,7 @@ env:
 jobs:
   core-tests:
     name: TyulenCore tests
-    runs-on: macos-15
+    runs-on: macos-15-intel
     steps:
       - uses: actions/checkout@v4
 
@@ -29,7 +29,7 @@ jobs:
 
   ios-build:
     name: Build unsigned IPA
-    runs-on: macos-15
+    runs-on: macos-15-intel
     needs: core-tests
     steps:
       - uses: actions/checkout@v4
