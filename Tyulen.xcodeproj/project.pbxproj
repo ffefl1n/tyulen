@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		25470D03B9273CF960ADE7B3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D6FDB329B7E5B2DFBB0F81F4 /* PrivacyInfo.xcprivacy */; };
+		452F900F7A4C4CD0720E543E /* YTDLP in Frameworks */ = {isa = PBXBuildFile; productRef = E04B96E24B91C901DBA68CE0 /* YTDLP */; };
+		4BD09E36B0E0AC952174D16C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0A49998EA555ADFAF3DA641 /* Assets.xcassets */; };
+		532F8DB4C7120A6A8EAA6835 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF42D1802C5849E5429A8932 /* HomeView.swift */; };
+		59F22C7F68B1106FF4C04F3A /* PhotoSaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 329AF7EE9505F9761E6F4998 /* PhotoSaver.swift */; };
+		5C51FD9FF81FC908B984DBE4 /* LibraryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA9F72FBDBDBDD97596B036C /* LibraryStore.swift */; };
+		64618668B2D3F5F04EC3266A /* TyulenCore in Frameworks */ = {isa = PBXBuildFile; productRef = 0267EC630A6649EA055083FB /* TyulenCore */; };
+		6F83B37328EF9ED5C90DBB5C /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F5BF526571A2CEC1A695E86 /* Formatters.swift */; };
+		88BCDD3EA1CE1BF9B3217AF2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1315309204648F642ED3A7EC /* RootView.swift */; };
+		92C2CA9FE03B50AAA946CB3E /* DownloadsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F56900ADBB8CC73C53FF8794 /* DownloadsView.swift */; };
+		9ACC3E699A073C76DE675E53 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEB173C43B8B08B17AAC158C /* AppState.swift */; };
+		C7750E31E14EDAC0FCD79586 /* TyulenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C059C73C435DFCAC21E0B1 /* TyulenApp.swift */; };
+		CF200EBACA9068ED9A32C444 /* YTDLPService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 906ADB4C45EA185C43B4AE33 /* YTDLPService.swift */; };
+		D24610256F380FABEB5F79C9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFDAD0F3074D5196A2331866 /* SettingsView.swift */; };
+		D8FF055DA035CBA9EE924C3C /* MediaCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 744A34BC080887BAFE61A738 /* MediaCardView.swift */; };
+		DFEEF01A940E77ABDEDCC252 /* QuickLookPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF2803FED40264E5C2694DFE /* QuickLookPreview.swift */; };
+		EBD0BC02AE59D9121B0270AC /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6AE2E3E06C9AE6DB1EF611F /* DownloadManager.swift */; };
+		EBFE25073F8C9B1400BEE5AB /* MediaMerger.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD43C59719F45A59A9892A8B /* MediaMerger.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1315309204648F642ED3A7EC /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		329AF7EE9505F9761E6F4998 /* PhotoSaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoSaver.swift; sourceTree = "<group>"; };
+		4F5BF526571A2CEC1A695E86 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		6A98DE1327DF90065C9F135D /* Tyulen.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Tyulen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		744A34BC080887BAFE61A738 /* MediaCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaCardView.swift; sourceTree = "<group>"; };
+		906ADB4C45EA185C43B4AE33 /* YTDLPService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YTDLPService.swift; sourceTree = "<group>"; };
+		B3C059C73C435DFCAC21E0B1 /* TyulenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TyulenApp.swift; sourceTree = "<group>"; };
+		BA9F72FBDBDBDD97596B036C /* LibraryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryStore.swift; sourceTree = "<group>"; };
+		BD43C59719F45A59A9892A8B /* MediaMerger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaMerger.swift; sourceTree = "<group>"; };
+		BEB173C43B8B08B17AAC158C /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		CF42D1802C5849E5429A8932 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		CFDAD0F3074D5196A2331866 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D6AE2E3E06C9AE6DB1EF611F /* DownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		D6FDB329B7E5B2DFBB0F81F4 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		DF2803FED40264E5C2694DFE /* QuickLookPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLookPreview.swift; sourceTree = "<group>"; };
+		E0A49998EA555ADFAF3DA641 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E7E8B855E802132E401B5757 /* TyulenCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = TyulenCore; path = Packages/TyulenCore; sourceTree = SOURCE_ROOT; };
+		F56900ADBB8CC73C53FF8794 /* DownloadsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		58CFECF5BC3EEA926AFAD938 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64618668B2D3F5F04EC3266A /* TyulenCore in Frameworks */,
+				452F900F7A4C4CD0720E543E /* YTDLP in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1CE4D9F812CCF9767807755F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BEB173C43B8B08B17AAC158C /* AppState.swift */,
+				B3C059C73C435DFCAC21E0B1 /* TyulenApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		46E8BBA26A454233746EC911 = {
+			isa = PBXGroup;
+			children = (
+				55DBE97259FA8E645DF305B6 /* Packages */,
+				B7F7A398158DA24C52043BA9 /* Tyulen */,
+				B083028661463915F1185688 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		55DBE97259FA8E645DF305B6 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				E7E8B855E802132E401B5757 /* TyulenCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		A462C9E51BCA600D4C0EE613 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				D6AE2E3E06C9AE6DB1EF611F /* DownloadManager.swift */,
+				4F5BF526571A2CEC1A695E86 /* Formatters.swift */,
+				BA9F72FBDBDBDD97596B036C /* LibraryStore.swift */,
+				BD43C59719F45A59A9892A8B /* MediaMerger.swift */,
+				329AF7EE9505F9761E6F4998 /* PhotoSaver.swift */,
+				906ADB4C45EA185C43B4AE33 /* YTDLPService.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		B083028661463915F1185688 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6A98DE1327DF90065C9F135D /* Tyulen.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B7F7A398158DA24C52043BA9 /* Tyulen */ = {
+			isa = PBXGroup;
+			children = (
+				1CE4D9F812CCF9767807755F /* App */,
+				A462C9E51BCA600D4C0EE613 /* Core */,
+				E2C313DF2622BC0B12C40B5F /* Resources */,
+				EC4F1D53C333CC73FE47691C /* UI */,
+			);
+			path = Tyulen;
+			sourceTree = "<group>";
+		};
+		E2C313DF2622BC0B12C40B5F /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E0A49998EA555ADFAF3DA641 /* Assets.xcassets */,
+				D6FDB329B7E5B2DFBB0F81F4 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EC4F1D53C333CC73FE47691C /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				F56900ADBB8CC73C53FF8794 /* DownloadsView.swift */,
+				CF42D1802C5849E5429A8932 /* HomeView.swift */,
+				744A34BC080887BAFE61A738 /* MediaCardView.swift */,
+				DF2803FED40264E5C2694DFE /* QuickLookPreview.swift */,
+				1315309204648F642ED3A7EC /* RootView.swift */,
+				CFDAD0F3074D5196A2331866 /* SettingsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CFFFA3CD10A433760F15C57F /* Tyulen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF3FC42EF18F339F85FC1A53 /* Build configuration list for PBXNativeTarget "Tyulen" */;
+			buildPhases = (
+				091340223C8E1840504E536A /* Sources */,
+				3C75260BD41240672C60AD01 /* Resources */,
+				58CFECF5BC3EEA926AFAD938 /* Frameworks */,
+				F132C7AE44701D48B29189F7 /* Install Python for yt-dlp */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Tyulen;
+			packageProductDependencies = (
+				0267EC630A6649EA055083FB /* TyulenCore */,
+				E04B96E24B91C901DBA68CE0 /* YTDLP */,
+			);
+			productName = Tyulen;
+			productReference = 6A98DE1327DF90065C9F135D /* Tyulen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E517E23914C77C063D32A9EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					CFFFA3CD10A433760F15C57F = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 76B009D51972107EA6B52E33 /* Build configuration list for PBXProject "Tyulen" */;
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ru,
+			);
+			mainGroup = 46E8BBA26A454233746EC911;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5D33746836A36DD20C1B7148 /* XCRemoteSwiftPackageReference "ytdlp-apple" */,
+				4C572BE00A59764B09707882 /* XCLocalSwiftPackageReference "Packages/TyulenCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B083028661463915F1185688 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CFFFA3CD10A433760F15C57F /* Tyulen */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3C75260BD41240672C60AD01 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4BD09E36B0E0AC952174D16C /* Assets.xcassets in Resources */,
+				25470D03B9273CF960ADE7B3 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		F132C7AE44701D48B29189F7 /* Install Python for yt-dlp */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Install Python for yt-dlp";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${BUILD_DIR%/Build/*}/SourcePackages/checkouts/ytdlp-apple/scripts/install-python.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		091340223C8E1840504E536A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9ACC3E699A073C76DE675E53 /* AppState.swift in Sources */,
+				EBD0BC02AE59D9121B0270AC /* DownloadManager.swift in Sources */,
+				92C2CA9FE03B50AAA946CB3E /* DownloadsView.swift in Sources */,
+				6F83B37328EF9ED5C90DBB5C /* Formatters.swift in Sources */,
+				532F8DB4C7120A6A8EAA6835 /* HomeView.swift in Sources */,
+				5C51FD9FF81FC908B984DBE4 /* LibraryStore.swift in Sources */,
+				D8FF055DA035CBA9EE924C3C /* MediaCardView.swift in Sources */,
+				EBFE25073F8C9B1400BEE5AB /* MediaMerger.swift in Sources */,
+				59F22C7F68B1106FF4C04F3A /* PhotoSaver.swift in Sources */,
+				DFEEF01A940E77ABDEDCC252 /* QuickLookPreview.swift in Sources */,
+				88BCDD3EA1CE1BF9B3217AF2 /* RootView.swift in Sources */,
+				D24610256F380FABEB5F79C9 /* SettingsView.swift in Sources */,
+				C7750E31E14EDAC0FCD79586 /* TyulenApp.swift in Sources */,
+				CF200EBACA9068ED9A32C444 /* YTDLPService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		21B49EBB914F8C929B40CC9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4891C23DC20199B74FBCD041 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		69A433D094902A7E234B6E70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Support/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tyulen;
+				PRODUCT_NAME = Tyulen;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		861E6D6E90B7270820A6C795 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Support/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.tyulen;
+				PRODUCT_NAME = Tyulen;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		76B009D51972107EA6B52E33 /* Build configuration list for PBXProject "Tyulen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4891C23DC20199B74FBCD041 /* Debug */,
+				21B49EBB914F8C929B40CC9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DF3FC42EF18F339F85FC1A53 /* Build configuration list for PBXNativeTarget "Tyulen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69A433D094902A7E234B6E70 /* Debug */,
+				861E6D6E90B7270820A6C795 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4C572BE00A59764B09707882 /* XCLocalSwiftPackageReference "Packages/TyulenCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/TyulenCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5D33746836A36DD20C1B7148 /* XCRemoteSwiftPackageReference "ytdlp-apple" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Catlyn-Lab/ytdlp-apple.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.1.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0267EC630A6649EA055083FB /* TyulenCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TyulenCore;
+		};
+		E04B96E24B91C901DBA68CE0 /* YTDLP */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5D33746836A36DD20C1B7148 /* XCRemoteSwiftPackageReference "ytdlp-apple" */;
+			productName = YTDLP;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E517E23914C77C063D32A9EE /* Project object */;
+}

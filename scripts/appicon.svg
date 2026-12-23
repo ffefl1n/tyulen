@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#082B4A"/>
+      <stop offset="0.55" stop-color="#0C5E82"/>
+      <stop offset="1" stop-color="#13A6BC"/>
+    </linearGradient>
+    <linearGradient id="seal" gradientUnits="userSpaceOnUse" x1="330" y1="270" x2="710" y2="860">
+      <stop offset="0" stop-color="#F4FBFE"/>
+      <stop offset="0.55" stop-color="#DDEEF6"/>
+      <stop offset="1" stop-color="#B6D7E8"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD35C"/>
+      <stop offset="1" stop-color="#FF9A1A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7FE3F2" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#7FE3F2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="500" r="440" fill="url(#glow)"/>
+
+  <!-- bubbles -->
+  <circle cx="168" cy="246" r="22" fill="#FFFFFF" fill-opacity="0.20"/>
+  <circle cx="232" cy="164" r="12" fill="#FFFFFF" fill-opacity="0.26"/>
+  <circle cx="852" cy="276" r="16" fill="#FFFFFF" fill-opacity="0.20"/>
+  <circle cx="792" cy="186" r="9" fill="#FFFFFF" fill-opacity="0.28"/>
+  <circle cx="890" cy="370" r="8" fill="#FFFFFF" fill-opacity="0.22"/>
+
+  <!-- sea -->
+  <path d="M0 850 C 130 796, 250 906, 380 850 C 510 796, 630 906, 760 850 C 850 812, 940 826, 1024 856 L1024 1024 L0 1024 Z" fill="#062B49" fill-opacity="0.55"/>
+  <path d="M0 906 C 150 862, 270 954, 420 906 C 560 862, 680 954, 820 906 C 900 880, 970 888, 1024 904 L1024 1024 L0 1024 Z" fill="#041E33" fill-opacity="0.65"/>
+
+  <!-- seal -->
+  <g>
+    <!-- tail hint -->
+    <ellipse cx="236" cy="792" rx="104" ry="52" transform="rotate(-28 236 792)" fill="#9CC3D9"/>
+    <ellipse cx="788" cy="792" rx="104" ry="52" transform="rotate(28 788 792)" fill="#9CC3D9"/>
+
+    <!-- body -->
+    <path d="M512 372 C 722 372, 808 560, 782 720 C 762 830, 648 862, 512 862 C 376 862, 262 830, 242 720 C 216 560, 302 372, 512 372 Z" fill="url(#seal)"/>
+    <!-- belly -->
+    <ellipse cx="512" cy="752" rx="172" ry="92" fill="#FCFEFF" fill-opacity="0.88"/>
+    <!-- head -->
+    <circle cx="512" cy="452" r="184" fill="url(#seal)"/>
+    <!-- ear dots -->
+    <circle cx="336" cy="466" r="15" fill="#93BACF"/>
+    <circle cx="688" cy="466" r="15" fill="#93BACF"/>
+
+    <!-- cheeks -->
+    <ellipse cx="388" cy="520" rx="36" ry="21" fill="#F49C9C" fill-opacity="0.42"/>
+    <ellipse cx="636" cy="520" rx="36" ry="21" fill="#F49C9C" fill-opacity="0.42"/>
+
+    <!-- eyes -->
+    <circle cx="432" cy="432" r="27" fill="#10283C"/>
+    <circle cx="592" cy="432" r="27" fill="#10283C"/>
+    <circle cx="442" cy="421" r="9" fill="#FFFFFF"/>
+    <circle cx="602" cy="421" r="9" fill="#FFFFFF"/>
+    <circle cx="424" cy="444" r="4.5" fill="#FFFFFF" fill-opacity="0.75"/>
+    <circle cx="584" cy="444" r="4.5" fill="#FFFFFF" fill-opacity="0.75"/>
+
+    <!-- muzzle -->
+    <ellipse cx="512" cy="532" rx="104" ry="80" fill="#FFFFFF"/>
+    <!-- nose -->
+    <path d="M512 490 C 536 490, 548 502, 548 518 C 548 536, 530 546, 512 546 C 494 546, 476 536, 476 518 C 476 502, 488 490, 512 490 Z" fill="#10283C"/>
+    <!-- mouth -->
+    <path d="M512 546 L512 568 M512 568 C 500 590, 476 592, 462 576 M512 568 C 524 590, 548 592, 562 576" fill="none" stroke="#10283C" stroke-width="10" stroke-linecap="round"/>
+    <!-- whiskers -->
+    <g stroke="#7FA6BC" stroke-width="8" stroke-linecap="round" fill="none">
+      <path d="M396 538 C 354 526, 320 524, 290 532"/>
+      <path d="M398 560 C 356 564, 324 576, 300 594"/>
+      <path d="M628 538 C 670 526, 704 524, 734 532"/>
+      <path d="M626 560 C 668 564, 700 576, 724 594"/>
+    </g>
+
+    <!-- front flippers -->
+    <path d="M322 726 C 262 744, 226 796, 248 842 C 272 890, 346 862, 388 806 Z" fill="#B3D4E6"/>
+    <path d="M702 726 C 762 744, 798 796, 776 842 C 752 890, 678 862, 636 806 Z" fill="#B3D4E6"/>
+  </g>
+
+  <!-- download badge -->
+  <g>
+    <circle cx="782" cy="772" r="132" fill="#0A3A5C" fill-opacity="0.35"/>
+    <circle cx="782" cy="772" r="124" fill="url(#badge)" stroke="#F2FBFF" stroke-width="10"/>
+    <rect x="764" y="694" width="36" height="74" rx="10" fill="#0B2E4F"/>
+    <path d="M724 756 L840 756 L782 824 Z" fill="#0B2E4F"/>
+    <path d="M730 852 L730 862 Q730 878 746 878 L818 878 Q834 878 834 862 L834 852" fill="none" stroke="#0B2E4F" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

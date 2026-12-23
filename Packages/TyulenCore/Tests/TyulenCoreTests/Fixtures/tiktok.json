@@ -1,0 +1,69 @@
+{
+ "id": "7123456789012345678",
+ "title": "Тест TikTok #fyp",
+ "uploader": "demo_creator",
+ "duration": 14.4,
+ "thumbnail": "https://p16-sign.tiktokcdn.com/thumb.jpeg",
+ "webpage_url": "https://www.tiktok.com/@demo_creator/video/7123456789012345678",
+ "extractor_key": "TikTok",
+ "_type": "video",
+ "formats": [
+  {
+   "format_id": "h264_540p_123456",
+   "ext": "mp4",
+   "vcodec": "h264",
+   "acodec": "aac",
+   "height": 540,
+   "width": 960,
+   "fps": 30,
+   "tbr": 812.5,
+   "filesize": 1462500,
+   "protocol": "https"
+  },
+  {
+   "format_id": "bytevc1_1080p_123457",
+   "ext": "mp4",
+   "vcodec": "h265",
+   "acodec": "aac",
+   "height": 1080,
+   "width": 1920,
+   "fps": 30,
+   "tbr": 1700.0,
+   "filesize": 3060000,
+   "protocol": "https"
+  },
+  {
+   "format_id": "bytevc1_1080p_123458",
+   "ext": "mp4",
+   "vcodec": "h265",
+   "acodec": "aac",
+   "height": 1080,
+   "width": 1920,
+   "fps": 30,
+   "tbr": 1900.0,
+   "filesize": 3420000,
+   "protocol": "https"
+  },
+  {
+   "format_id": "h264_720p_123459",
+   "ext": "mp4",
+   "vcodec": "h264",
+   "acodec": "aac",
+   "height": 720,
+   "width": 1280,
+   "fps": 30,
+   "tbr": 1100.0,
+   "filesize": 1980000,
+   "protocol": "https"
+  },
+  {
+   "format_id": "audio",
+   "ext": "m4a",
+   "vcodec": "none",
+   "acodec": "aac",
+   "abr": 128.0,
+   "filesize": 230400,
+   "protocol": "https"
+  }
+ ]
+}

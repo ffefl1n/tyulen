@@ -1,0 +1,116 @@
+name: Build & Release
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  RELEASE_TAG: v1.0.0
+
+jobs:
+  core-tests:
+    name: TyulenCore tests
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run Swift package tests
+        working-directory: Packages/TyulenCore
+        run: swift test
+
+  ios-build:
+    name: Build unsigned IPA
+    runs-on: macos-15
+    needs: core-tests
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build for iOS device (unsigned)
+        run: |
+          xcodebuild clean build \
+            -project Tyulen.xcodeproj \
+            -scheme Tyulen \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/device \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            EXPANDED_CODE_SIGN_IDENTITY="-" \
+            PROVISIONING_PROFILE_SPECIFIER="" \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          set -euo pipefail
+          APP="build/device/Build/Products/Release-iphoneos/Tyulen.app"
+          if [ ! -d "$APP" ]; then
+            echo "error: $APP not found" >&2
+            exit 1
+          fi
+          rm -rf build/ipa
+          mkdir -p build/ipa/Payload
+          cp -R "$APP" build/ipa/Payload/
+          (cd build/ipa && zip -qr9 ../Tyulen-unsigned.ipa Payload)
+          shasum -a 256 build/Tyulen-unsigned.ipa | tee build/Tyulen-unsigned.ipa.sha256
+          du -sh build/Tyulen-unsigned.ipa
+          unzip -l build/Tyulen-unsigned.ipa | tail -5
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Tyulen-unsigned-ipa
+          path: |
+            build/Tyulen-unsigned.ipa
+            build/Tyulen-unsigned.ipa.sha256
+          retention-days: 30
+
+      - name: Create or update GitHub Release
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ env.RELEASE_TAG }}
+          name: Тюлень ${{ env.RELEASE_TAG }} — unsigned IPA
+          body: |
+            ## Тюлень v1.0.0
+
+            Первый публичный релиз: iOS-приложение для скачивания видео и аудио с YouTube, SoundCloud, TikTok и других сайтов, поддерживаемых yt-dlp. Всё работает на устройстве: встроенный Python + yt-dlp, без серверов и без ffmpeg.
+
+            ### Что внутри
+            - Анализ ссылки и выбор качества: видео H.264 до 1080p (видео + звук склеиваются на устройстве через AVFoundation) и аудио M4A / MP3 / AAC / FLAC / WAV.
+            - Очередь загрузок с прогрессом, скоростью, ETA, отменой и повтором.
+            - Файлы в «Файлы → Тюлень → Downloads», предпросмотр QuickLook, сохранение в «Фото».
+            - Русский интерфейс, тёмная тема, ссылка `tyulen://download?url=…`.
+
+            ### Ограничения
+            - Только контент без DRM; DRM-видео отклоняются.
+            - Нет ffmpeg: без VP9/AV1/WebM/Opus, 1440p/4K и конвертации между форматами.
+            - Загрузка идёт, пока приложение активно на экране.
+
+            ### Установка
+            `Tyulen-unsigned.ipa` — **неподписанная** сборка (iOS 17+, только iPhone). Она не установится «как есть»: переподпишите её своим Apple ID через AltStore, Sideloadly, Feather и т. п. или установите через TrollStore. SHA-256 — в файле `Tyulen-unsigned.ipa.sha256`.
+
+            Собрано автоматически в GitHub Actions (macos-15) из коммита `${{ github.sha }}`.
+          files: |
+            build/Tyulen-unsigned.ipa
+            build/Tyulen-unsigned.ipa.sha256
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
