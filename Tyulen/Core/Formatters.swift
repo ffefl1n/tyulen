@@ -4,10 +4,6 @@ import Foundation
 enum Fmt {
     private static let byteFormatter: ByteCountFormatter = {
         let formatter = ByteCountFormatter()
-        #if canImport(Darwin)
-        // ByteCountFormatter on Apple platforms inherits `locale` from Formatter.
-        formatter.locale = Locale(identifier: "ru_RU")
-        #endif
         formatter.countStyle = .file
         formatter.allowedUnits = [.useKB, .useMB, .useGB]
         formatter.includesUnit = true
